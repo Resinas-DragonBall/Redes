@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resinas DragonBall / Pokemanía3D</title>
-  
-  <!-- Fuente Bangers desde Google Fonts (Estilo Anime/Manga) -->
+  <title>Killoo3D / Pokemanía3D</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
@@ -17,22 +16,22 @@
       background-position: center center;
       background-repeat: no-repeat;
       background-attachment: fixed;
-      background-color: #000000; 
+      background-color: #000000;
       height: 100%;
       transition: background-image 0.3s ease-in-out;
     }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: transparent; 
+      background: transparent;
       color: #ffffff;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-end; 
+      justify-content: flex-end;
       min-height: 100vh;
       margin: 0;
-      padding: 20px 20px 40px 20px; 
+      padding: 20px 20px 40px 20px;
       box-sizing: border-box;
     }
 
@@ -79,7 +78,7 @@
 
     /* Recuadro con el título */
     .card {
-      background: rgba(30, 30, 30, 0.85); 
+      background: rgba(30, 30, 30, 0.85);
       border: 1px solid #FFB703;
       border-radius: 20px;
       padding: 20px 24px;
@@ -87,7 +86,7 @@
       width: 100%;
       max-width: 360px;
       box-shadow: 0 10px 25px rgba(0,0,0,0.7);
-      backdrop-filter: blur(5px); 
+      backdrop-filter: blur(5px);
       margin-bottom: 20px;
       box-sizing: border-box;
     }
@@ -168,54 +167,72 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- Pestañas -->
   <div class="tabs-container">
-    <button id="tab-db" class="tab-btn tab-active" onclick="switchTab('db')">DRAGON BALL</button>
-    <button id="tab-pm" class="tab-btn tab-inactive" onclick="switchTab('pm')">POKEMANÍA3D</button>
+    <button id="tab-db" class="tab-btn tab-active" onclick="switchTab('db')">
+      KILLOO3D
+    </button>
+
+    <button id="tab-pm" class="tab-btn tab-inactive" onclick="switchTab('pm')">
+      POKEMANÍA3D
+    </button>
   </div>
 
   <!-- Recuadro con el título -->
   <div class="card">
-    <h1 id="main-title">Resinas DragonBall</h1>
+    <h1 id="main-title">Killoo3D</h1>
     <p id="main-subtitle">¡Síguenos en nuestras redes!</p>
   </div>
 
-  <!-- Botones de redes -->
+  <!-- Botones de redes sociales -->
   <div class="button-container">
-    <a id="link-instagram" href="https://www.instagram.com/resinasdragonball" class="btn instagram" target="_blank">
+
+    <a id="link-instagram"
+       href="https://www.instagram.com/resinasdragonball"
+       class="btn instagram"
+       target="_blank">
       <img src="Instagram.png" alt="Instagram">
       Instagram
     </a>
 
-    <a id="link-tiktok" href="https://www.tiktok.com/@resinasdragonball" class="btn tiktok" target="_blank">
+    <a id="link-tiktok"
+       href="https://www.tiktok.com/@resinasdragonball"
+       class="btn tiktok"
+       target="_blank">
       <img src="TikTok.png" alt="TikTok">
       TikTok
     </a>
 
-    <a id="link-whatsapp" href="https://wa.me/34633950766" class="btn whatsapp" target="_blank">
+    <a id="link-whatsapp"
+       href="https://wa.me/34633950766"
+       class="btn whatsapp"
+       target="_blank">
       <img src="WhatsApp.png" alt="WhatsApp">
       WhatsApp
     </a>
+
   </div>
 
   <script>
     // Configuración de datos para cada pestaña
     const data = {
       db: {
-        title: "Resinas DragonBall",
+        title: "Killoo3D",
         subtitle: "¡Síguenos en nuestras redes!",
         bgImage: "url('fondo.png?v=13')",
         instagram: "https://www.instagram.com/resinasdragonball",
         tiktok: "https://www.tiktok.com/@resinasdragonball",
         whatsapp: "https://wa.me/34633950766"
       },
+
       pm: {
         title: "Pokemanía 3D",
         subtitle: "¡Síguenos en nuestras redes!",
         bgImage: "url('fondo2.png?v=3')",
-        instagram: "https://www.instagram.com/resinasdragonball", // Mismo Instagram que DragonBall
+        instagram: "https://www.instagram.com/resinasdragonball",
         tiktok: "https://www.tiktok.com/@pokemania3d0?_r=1&_t=ZN-9ADoKgChuje",
         whatsapp: "https://wa.me/34633950766"
       }
